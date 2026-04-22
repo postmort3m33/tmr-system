@@ -2,6 +2,8 @@
 
 A fault-tolerant environmental monitoring system built on an ESP32 using three BME280 sensors and an ST7735 display. Implements Triple Modular Redundancy with majority voting, sensor health scoring, and lifetime dropout tracking — concepts drawn from real aerospace and safety-critical system design.
 
+![Image](project-image2.png)
+
 ---
 
 ## Hardware
